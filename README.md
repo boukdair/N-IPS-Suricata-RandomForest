@@ -88,7 +88,7 @@ N-IPS-Suricata-RandomForest/
 Assurez-vous d'avoir **Python 3** installé, puis installez les bibliothèques nécessaires :
 
 ```bash
-git clone [https://github.com/TON-PSEUDO-GITHUB/N-IPS-Suricata-RandomForest.git](https://github.com/TON-PSEUDO-GITHUB/N-IPS-Suricata-RandomForest.git)
+git clone [https://github.com/boukdair/N-IPS-Suricata-RandomForest.git](https://github.com/boukdair/N-IPS-Suricata-RandomForest.git)
 cd N-IPS-Suricata-RandomForest
 pip install -r requirements.txt
 ```
