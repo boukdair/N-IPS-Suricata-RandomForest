@@ -1,0 +1,9 @@
+# Fichiers de données générés
+*.csv
+
+# Modèles et encodeurs entraînés
+*.pkl
+
+# Cache Python
+__pycache__/
+*.py[cod]
